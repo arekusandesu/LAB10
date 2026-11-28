@@ -37,6 +37,7 @@
             labelResult = new Label();
             buttonClear = new Button();
             checkBoxNotifications = new CheckBox();
+            button1 = new Button();
             SuspendLayout();
             // 
             // textBoxName
@@ -124,11 +125,22 @@
             checkBoxNotifications.Text = "Включить уведомления";
             checkBoxNotifications.UseVisualStyleBackColor = true;
             // 
+            // button1
+            // 
+            button1.Location = new Point(351, 340);
+            button1.Name = "button1";
+            button1.Size = new Size(94, 29);
+            button1.TabIndex = 9;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(button1);
             Controls.Add(checkBoxNotifications);
             Controls.Add(buttonClear);
             Controls.Add(labelResult);
@@ -155,5 +167,6 @@
         private Label labelResult;
         private Button buttonClear;
         private CheckBox checkBoxNotifications;
+        private Button button1;
     }
 }

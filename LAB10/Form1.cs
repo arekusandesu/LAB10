@@ -44,9 +44,9 @@ namespace LAB10
             if (comboBoxEvent.SelectedItem == null)
             {
                 MessageBox.Show(
-                    "Выберите мероприятие.", 
-                    "Ошибка выбора", 
-                    MessageBoxButtons.OK, 
+                    "Выберите мероприятие.",
+                    "Ошибка выбора",
+                    MessageBoxButtons.OK,
                     MessageBoxIcon.Warning);
                 return;
             }
@@ -63,9 +63,9 @@ namespace LAB10
             else
             {
                 MessageBox.Show(
-                    "Выберите формат участия.", 
-                    "Ошибка выбора", 
-                    MessageBoxButtons.OK, 
+                    "Выберите формат участия.",
+                    "Ошибка выбора",
+                    MessageBoxButtons.OK,
                     MessageBoxIcon.Warning);
             }
 
@@ -95,6 +95,11 @@ namespace LAB10
             radioOnline.Checked = false;
             checkBoxNotifications.Checked = false;
             labelResult.Text = "";
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
